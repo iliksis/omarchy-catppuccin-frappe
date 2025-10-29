@@ -1,0 +1,4 @@
+@define-color foreground #c6d0f5; /* text */
+@define-color background #303446; /* base */
+@define-color border     #232634; /* crust */
+@define-color accent     #8caaee; /* blue */
